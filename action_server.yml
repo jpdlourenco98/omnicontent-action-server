@@ -1,0 +1,29 @@
+# Action server configuration for Omnicontent Action Server
+# Edit values as needed for your environment
+
+server:
+  host: "0.0.0.0"
+  port: 8080
+  workers: 4
+
+logging:
+  level: INFO
+  file: logs/action_server.log
+
+cors:
+  allowed_origins:
+    - "*"
+
+security:
+  enable_tls: false
+  tls_cert: ""
+  tls_key: ""
+
+database:
+  # example sqlite connection string; replace with your DB URL as needed
+  url: "sqlite:///data/action_server.db"
+
+# Example runtime options
+runtime:
+  environment: development
+  debug: false
